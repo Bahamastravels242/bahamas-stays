@@ -14,3 +14,9 @@
 .luxury-property-card .property-btn { background: #c9a96e; color: #1a1305; border-radius: 999px; padding: 12px 20px; }
 .luxury-property-card .property-btn:hover { background: #d8bb82; }
 .luxury-property-card .property-btn:focus-visible { outline: 2px solid #d8bb82; outline-offset: 3px; }
+
+/* Floor plan viewer: outline the chosen room instead of covering it with a gold film. */
+.sl-hot.is-hot, .sl-hot:focus-visible { background: transparent; box-shadow: none; }
+.sl-plan-img { border-radius: 0; }
+.sl-stats:empty { display: none; }
+.sl-overlay { z-index: 100000; } /* above the phone menu bar on the homepage */

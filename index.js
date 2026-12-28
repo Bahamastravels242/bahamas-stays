@@ -15,10 +15,20 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 app.use(express.json());
 app.use(cookieParser());
 
-// ── HOMEPAGE ──
+// ── COMING SOON GATE ──
+const PREVIEW_PASSWORD = 'BahamasPreview2026';
+
 app.get('/', function(req, res) {
-    res.set('Cache-Control', 'no-cache');
-    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+    var cookie = req.cookies && req.cookies.preview_access;
+    var query = req.query.preview;
+    if (query === PREVIEW_PASSWORD) {
+        res.cookie('preview_access', PREVIEW_PASSWORD, { maxAge: 86400000 });
+        return res.sendFile(path.join(__dirname, 'public', 'index.html'));
+    }
+    if (cookie === PREVIEW_PASSWORD) {
+        return res.sendFile(path.join(__dirname, 'public', 'index.html'));
+    }
+    return res.sendFile(path.join(__dirname, 'public', 'coming-soon.html'));
 });
 
 // ── OPERATOR LOGOUT ──

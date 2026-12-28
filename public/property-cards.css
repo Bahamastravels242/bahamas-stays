@@ -1,9 +1,11 @@
 /* Navy and gold property cards (homepage and All Stays). */
+:root { --sl-serif: 'Playfair Display', Georgia, serif; --sl-sans: 'DM Sans', system-ui, sans-serif; }
 .luxury-property-card { background: #0c1830; border: 1px solid rgba(201,169,110,0.18); border-radius: 20px; display: flex; flex-direction: column; }
 .luxury-property-card .property-image-wrap { height: auto; aspect-ratio: 4 / 3; }
 .luxury-property-card .property-name-band { background: none; border: 0; min-height: 0; padding: 22px 22px 4px; justify-content: flex-start; text-align: left; }
 .luxury-property-card .property-name-band h3 { font-size: 22px; text-transform: none; letter-spacing: 0; color: #F4EFE6; }
 .luxury-property-card .property-detail-zone { background: none; padding: 0 22px 22px; flex: 1; display: flex; flex-direction: column; }
+.luxury-property-card .property-stars { text-align: left; }
 .luxury-property-card .property-location-italic { text-align: left; font-family: 'DM Sans', sans-serif; font-style: normal; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #c9a96e; }
 .luxury-property-card .property-descriptor { text-align: left; font-size: 13px; color: rgba(244,239,230,0.72); }
 .luxury-property-card .property-bottom { margin-top: auto; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; }

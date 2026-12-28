@@ -148,6 +148,7 @@
             .footer-bottom { flex-direction: column; gap: 10px; text-align: center; }
         }
     </style>
+<link rel="stylesheet" href="/stay-layout.css">
 <link rel="stylesheet" href="/property-cards.css">
 </head>
 <body>
@@ -331,7 +332,7 @@ function renderProperties(properties) {
         var unit=priceUnit[p.property_type]||'/night';
         var desc=descriptors[p.property_type]||'Luxury Stay · Bahamas';
         var price=Number(p.price_per_night).toLocaleString();
-        return '<article class="luxury-property-card" onclick="window.location.href=\'/property.html?id='+p.id+'\'">' +
+        return '<article class="luxury-property-card" onclick="openStay('+p.id+')">' +
             '<div class="property-image-wrap"><img src="'+img+'" alt="'+p.name+'" onerror="this.src=\'/images/goldwynn-card.jpg\'"></div>' +
             '<div class="property-name-band"><h3>'+p.name+'</h3></div>' +
             '<div class="property-detail-zone">' +
@@ -340,7 +341,7 @@ function renderProperties(properties) {
             '<div class="property-descriptor">'+desc+'</div>' +
             '<div class="property-bottom">' +
             '<div class="property-price"><span class="property-price-from">From</span><span class="property-price-amount">$'+price+'</span><span class="property-price-unit">'+unit+'</span></div>' +
-            '<button class="property-btn" onclick="event.stopPropagation();window.location.href=\'/property.html?id='+p.id+'\'">View & Book</button>' +
+            '<button class="property-btn" onclick="event.stopPropagation();openStay('+p.id+')">View & Book</button>' +
             '</div></div></article>';
     }).join('');
 }
@@ -367,6 +368,8 @@ async function loadProperties() {
 loadProperties();
 </script>
 
+<script src="/stay-layout.js"></script>
+<script src="/stay-listings.js"></script>
 <script src="/date-picker.js"></script>
 </body>
 </html>

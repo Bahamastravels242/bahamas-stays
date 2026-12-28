@@ -1,0 +1,30 @@
+/* Navy and gold property cards (homepage and All Stays), plus the sample property band. */
+.luxury-property-card { background: #0A192F; border: 1px solid rgba(231,191,106,0.18); border-radius: 20px; display: flex; flex-direction: column; }
+.luxury-property-card .property-image-wrap { height: auto; aspect-ratio: 4 / 3; }
+.luxury-property-card .property-name-band { background: none; border: 0; min-height: 0; padding: 22px 22px 4px; justify-content: flex-start; text-align: left; }
+.luxury-property-card .property-name-band h3 { font-size: 22px; text-transform: none; letter-spacing: 0; color: #F4EFE6; }
+.luxury-property-card .property-detail-zone { background: none; padding: 0 22px 22px; flex: 1; display: flex; flex-direction: column; }
+.luxury-property-card .property-stars { display: none; }
+.luxury-property-card .property-location-italic { text-align: left; font-family: 'DM Sans', sans-serif; font-style: normal; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #E7BF6A; }
+.luxury-property-card .property-descriptor { text-align: left; font-size: 13px; color: rgba(244,239,230,0.72); }
+.luxury-property-card .property-bottom { margin-top: auto; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; }
+.luxury-property-card .property-price-from, .luxury-property-card .property-price-unit { color: rgba(244,239,230,0.65); }
+.luxury-property-card .property-price-amount { color: #F4EFE6; }
+.luxury-property-card .property-btn { background: #E7BF6A; color: #0A192F; border-radius: 999px; padding: 12px 20px; }
+.luxury-property-card .property-btn:hover { background: #F0CA79; }
+.luxury-property-card .property-btn:focus-visible { outline: 2px solid #F0CA79; outline-offset: 3px; }
+
+.sample-band { display: grid; grid-template-columns: 1fr 1fr; background: #0A192F; }
+.sample-band img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; display: block; }
+.sample-band-text { padding: 80px; align-self: center; }
+.sample-band-eyebrow { font-family: 'DM Sans', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #E7BF6A; margin-bottom: 16px; }
+.sample-band h2 { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 500; line-height: 1.15; color: #F4EFE6; margin-bottom: 16px; }
+.sample-band p { font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.7; color: rgba(244,239,230,0.78); margin-bottom: 28px; max-width: 30rem; }
+.sample-band a { display: inline-block; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600; background: #E7BF6A; color: #0A192F; text-decoration: none; padding: 14px 26px; border-radius: 999px; }
+.sample-band a:hover { background: #F0CA79; }
+@media (max-width: 820px) {
+  .sample-band { grid-template-columns: 1fr; }
+  .sample-band img { min-height: 0; height: 260px; order: -1; }
+  .sample-band-text { padding: 40px 24px 48px; }
+  .sample-band h2 { font-size: 30px; }
+}

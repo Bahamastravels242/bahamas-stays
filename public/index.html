@@ -264,6 +264,7 @@
             .bottom-nav-item.active span { color: var(--gold) !important; }
         }
     </style>
+<link rel="stylesheet" href="/property-cards.css">
 </head>
 <body>
 
@@ -477,6 +478,17 @@
     </div>
 </section>
 
+<!-- SAMPLE PROPERTY -->
+<section class="sample-band">
+    <div class="sample-band-text">
+        <div class="sample-band-eyebrow">For Property Owners</div>
+        <h2>See how your property could look</h2>
+        <p>Step inside our sample villa and see how guests can explore a property, room by room, before they book.</p>
+        <a href="/sample-property.html">Explore the sample villa</a>
+    </div>
+    <img src="/images/sample/pool.jpg" alt="Pool terrace overlooking the sea at the sample villa" loading="lazy">
+</section>
+
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
     <div class="contact-inner">
@@ -580,7 +592,7 @@
 
 <script>
 var allProperties = [];
-var imageMap = { 'The Residences at Goldwynn':'/images/goldwynn-card.jpg','Baha Mar Resort':'/images/bahamar-card.jpg','Albany Resort & Marina':'/images/albany-card.jpg','Exuma Cays Sailing Charter':'/images/exuma-charter-card.jpg','Harbour Island Pink Sand Villa':'/images/harbour-island-card.jpg' };
+var imageMap = { 'The Residences at Goldwynn':'/images/cards/goldwynn-card.jpg','Baha Mar Resort':'/images/cards/bahamar-card.jpg','Albany Resort & Marina':'/images/cards/albany-card.jpg','Exuma Cays Sailing Charter':'/images/cards/exuma-charter-card.jpg','Harbour Island Pink Sand Villa':'/images/cards/harbour-island-card.jpg' };
 var priceUnit = { 'Boat Charter':'/day','Diving':'/day' };
 var descriptors = { 'Hotel':'Luxury Hotel · Premium Amenities','Villa':'Private Villa · Exclusive Access','Boat Charter':'Private Charter · Full Day Experience','Diving':'Guided Diving · Expert Instructors' };
 
@@ -619,12 +631,12 @@ function renderProperties(properties) {
     var grid=document.getElementById('propertiesGrid');
     if (properties.length===0) { grid.innerHTML='<div class="loading">No properties found. Try adjusting your search.</div>'; return; }
     grid.innerHTML=properties.map(function(p) {
-        var img=imageMap[p.name]||'/images/goldwynn-card.jpg';
+        var img=imageMap[p.name]||'/images/cards/goldwynn-card.jpg';
         var unit=priceUnit[p.property_type]||'/night';
         var desc=descriptors[p.property_type]||'Luxury Stay · Bahamas';
         var price=Number(p.price_per_night).toLocaleString();
         return '<article class="luxury-property-card" onclick="window.location.href=\'/property.html?id='+p.id+'\'">' +
-            '<div class="property-image-wrap"><img src="'+img+'" alt="'+p.name+'" onerror="this.src=\'/images/goldwynn-card.jpg\'"></div>' +
+            '<div class="property-image-wrap"><img src="'+img+'" alt="'+p.name+'" onerror="this.src=\'/images/cards/goldwynn-card.jpg\'"></div>' +
             '<div class="property-name-band"><h3>'+p.name+'</h3></div>' +
             '<div class="property-detail-zone">' +
             '<div class="property-stars">★★★★★</div>' +
@@ -700,5 +712,6 @@ async function submitContact() {
 
 loadProperties();
 </script>
+<script src="/date-picker.js"></script>
 </body>
 </html>

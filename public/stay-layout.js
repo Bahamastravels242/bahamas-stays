@@ -9,7 +9,7 @@
  *   StayLayout.mount({
  *     el: '#stay-cards',
  *     units: [ ...see schema below... ],
- *     taxes: [ { label: 'VAT', rate: 0.10 }, { label: 'Tourism levy', amount: 10 } ],  // rate = percent, amount = flat per night
+ *     taxes: [ { label: 'VAT', rate: 0.10 }, { label: 'Tourism levy', rate: 0.05 } ],  // set your real rates
  *     onReserve: function (unit, room) { ... },          // optional
  *     onRequestFloorPlan: function (unit) { ... }        // optional
  *   });
@@ -65,7 +65,7 @@
     zoom: 2.6,
     taxes: [
       { label: 'VAT', rate: 0.10 },
-      { label: 'Tourism levy', amount: 10 }
+      { label: 'Tourism levy', rate: 0.05 }
     ],
     labels: {
       flagship: 'Signature',
@@ -86,7 +86,6 @@
       propHint: 'Hover a floor to explore.',
       checkIn: 'Check-in',
       checkOut: 'Check-out',
-      available: 'Available',
       unavailable: 'Unavailable',
       checking: 'Checking...',
       from: 'From'
@@ -514,9 +513,9 @@
       var total = rate;
       pBreak.appendChild(h('div', null, [h('span', { text: o.labels.nightly }), h('span', { text: money2(rate) })]));
       (o.taxes || []).forEach(function (t) {
-        var amt = t.amount != null ? t.amount : rate * t.rate;
+        var amt = rate * t.rate;
         total += amt;
-        pBreak.appendChild(h('div', null, [h('span', { text: t.amount != null ? t.label : t.label + ' (' + pct(t.rate) + ')' }), h('span', { text: money2(amt) })]));
+        pBreak.appendChild(h('div', null, [h('span', { text: t.label + ' (' + pct(t.rate) + ')' }), h('span', { text: money2(amt) })]));
       });
       pBreak.appendChild(h('div', { class: 'sl-total' }, [h('span', { text: o.labels.total }), h('span', { text: money2(total) })]));
     }

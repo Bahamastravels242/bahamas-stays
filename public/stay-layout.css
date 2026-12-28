@@ -12,7 +12,7 @@
   flex-direction: column;
   border-radius: 20px;
   overflow: hidden;
-  background: #0A192F;
+  background: #0c1830;
   color: #f4efe6;
   border: 1px solid rgba(255, 255, 255, 0.1);
   font-family: var(--sl-sans, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif);
@@ -23,8 +23,7 @@
   background: linear-gradient(135deg, #1b3a63, #0b1730);
   overflow: hidden;
 }
-.sl-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s ease; }
-.sl-card:hover .sl-card-media img { transform: scale(1.04); }
+.sl-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .sl-badge {
   position: absolute; top: 14px; left: 14px;
   padding: 5px 12px; border-radius: 999px;
@@ -33,7 +32,7 @@
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
 }
 .sl-card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-.sl-eyebrow { margin: 0; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #E7BF6A; }
+.sl-eyebrow { margin: 0; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #c9a96e; }
 .sl-card-title { margin: 0; font-family: var(--sl-serif, Georgia, 'Times New Roman', serif); font-size: 1.45rem; font-weight: 500; }
 .sl-meta { margin: 0; font-size: .9rem; color: rgba(244, 239, 230, .7); }
 .sl-price { margin: 8px 0 0; font-size: 1.05rem; }
@@ -50,8 +49,8 @@
 .sl-btn:focus-visible, .sl-hot:focus-visible, .sl-room-item:focus-visible, .sl-pill:focus-visible, .sl-close:focus-visible {
   outline: 2px solid #e6cf9f; outline-offset: 3px;
 }
-.sl-btn-primary { background: #E7BF6A; color: #1a1305; font-weight: 600; }
-.sl-btn-primary:hover { background: #F0CA79; }
+.sl-btn-primary { background: #c9a96e; color: #1a1305; font-weight: 600; }
+.sl-btn-primary:hover { background: #d8bb82; }
 .sl-btn-ghost { background: rgba(8, 16, 32, .55); color: #f4efe6; border-color: rgba(255, 255, 255, .28); }
 .sl-btn-ghost:hover { border-color: rgba(255, 255, 255, .6); }
 .sl-btn-outline { background: transparent; color: #f4efe6; border-color: rgba(201, 169, 110, .7); }
@@ -62,7 +61,7 @@
   --sl-bg: #060c18;
   --sl-ink: #f4efe6;
   --sl-muted: rgba(244, 239, 230, .68);
-  --sl-gold: #E7BF6A;
+  --sl-gold: #c9a96e;
   --sl-gold-ink: #1a1305;
   --sl-line: rgba(255, 255, 255, .14);
   --sl-glass: rgba(12, 24, 46, .62);
